@@ -1,5 +1,8 @@
 # MoodlIA Analyzer Web
 
+> [!WARNING]
+> **Discontinued.** This project is no longer maintained and the repository is archived. It is replaced by [MoodlIA Analyzer](https://github.com/gafapa/moodlia-analyzer), a desktop app for Windows, macOS and Linux that connects to any Moodle site with or without the MoodlIA plugin and covers this project's analyses and more.
+
 Client-side web application that reproduces the core Moodle analysis workflow of the desktop Python project in a React + Vite stack.
 
 [Status](#status) · [Getting started](#getting-started) · [Usage](#usage) · [Development](#development) · [Security and privacy](#security-and-privacy) · [Documentation](#documentation) · [License](#license)
